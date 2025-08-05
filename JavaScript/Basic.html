@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hello World</title>
+</head>
+<body>
+    <h1>Berbagai Jenis Tipe Data, dan Basic Javascript</h1>
+</body>
+<script>
+    // Memunculkan Hello World Dengan Javascript 
+    // (Dalam Javascript writeln bisa ditambahkan sebuah tag html)
+    // Teks Dibawah adalah tipe data String
+    document.writeln("<h1> Hello World </h1>");
+    document.writeln("<p>Ini adalah paragraf yang dibuat dengan javascript</p>");
+
+    // Tipe Data Number (Hanya ada satu tipe data number dalam Javascript)
+    document.writeln(100); // Ini adalah tipe data number (Desimal)
+    document.writeln("<br>");
+    document.writeln(100.3040); // Ini adalah tipe data number desimal
+    // Tipe data number juga bisa digunakan untuk angka notasi (Binary, Hexadesimal, Desimal, dan Octal)
+    document.writeln(0xFF); // Hexadecimal
+    document.writeln("<br>");
+    document.writeln(0b01100111); // Binary
+    document.writeln("<br>");
+    document.writeln(0o11); // Octal
+    
+    // Tipe Data Boolean
+    document.writeln(true); // True
+    document.writeln("<br>");
+    document.writeln(false); // False
+    document.writeln("<br>");
+
+    // Tipe data string (Lanjutan)
+    // Tipe data string bisa digabungkan menggunakan +
+    document.writeln("HTML" + " " + "Javascript");
+    document.writeln("<br/>")
+
+    // Variable
+    // Var variablenya;
+    var firstName = "Mario";
+    var middleName = "Leonard";
+    var lastName = "Salim";
+
+    document.writeln(firstName);
+
+    // Let Variable
+    let Name = "Mario Leonard Salim";
+    
+    document.writeln(Name);
+
+    Name = "Mario Leonard D' Salim";
+    
+    document.writeln(Name);
+
+    // Deklarasi dan Inisialisasi
+    let buah; // Deklarasi (Membuat sebuah variable kosong)
+    buah = "Pisang"; //Inisialisasi (Mengisi Data pada Variable)
+    console.log(buah) // Hasilnya menjadi pisang
+
+
+document.writeln("<br>");
+// Operasi Matematika
+let hasil = 1 + 9; // Operator Matematika BIasa
+document.writeln("8 + 2 = " + hasil);
+hasilPertama = hasil;
+document.writeln("<br>");
+hasil -= 2 // Operator Augmanted Assigments
+document.writeln("10 - 2 = " + hasil);
+document.writeln("<br>");
+
+let nilai = 20; // Operator Unary
+document.writeln(nilai);
+document.writeln("<br>");
+nilai ++;
+document.writeln(nilai);
+document.writeln("<br>");
+nilai --;
+document.writeln(nilai);
+document.writeln("<br>");
+nilai = -nilai;
+document.writeln(nilai);
+
+// Operasi Perbandingan
+let nomor = 12 == "12"; // True 
+document.writeln("<br>"); 
+document.writeln(nomor); // Penggunaan Sama Dengan
+
+nomor = 12 === "12"; // False
+document.writeln("<br>");
+document.writeln(nomor) // Sama dengan dan sama tipe
+
+nomor = 12 != "11";
+document.writeln("<br>");
+document.writeln(nomor);
+
+nomor = 12 !== 12;
+document.writeln("<br>");
+document.writeln(nomor);
+document.writeln("<br>");
+
+// Operator Logika 
+// Kita akan praktekan lewat kelulusan nilai siswa
+const nilaiSiswa = 40;
+const nilaiAbsensi = 80;
+
+const lulusUjian = nilaiSiswa > 75;
+document.writeln(lulusUjian);
+const lulusAbsensi = nilaiAbsensi > 70;
+
+const lulus = lulusUjian || lulusAbsensi; // Menggunakan Logika Dan untuk menyatakan lulus atau tidaknya murid
+document.writeln(lulus);
+
+// Penggunaan Logika Atau
+let buahApel = 2;
+let buahJeruk = 3;
+
+let totalBuah = buahApel + buahJeruk;
+let lolosProduksi = totalBuah >= 10;
+document.writeln("<br>");
+document.writeln(lolosProduksi)
+
+</script>
+</html>

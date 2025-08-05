@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Operator For While Do</title>
+  </head>
+  <body>
+    <script>
+      // For Operator
+      // For Loop adalah syntax yang digunakan untuk melakukan perulangan terhadap nilai true dan akan berhenti jika nilainya false.
+      //   Iterasi = Perulangan terus menerus untuk mencapai suatu nilai yang diinginkan
+      // Contoh
+      for (
+        /* Init Statement(Kondisi Awal) */ let i = 100;
+        /* Kondisi */ i <= 1000;
+        i++ /* Increment/decrement */
+      ) {
+        console.log(i); // Hasilnya akan melakukan perulangan dari 1 - 10 (Sesuai Dengan Kondisi True)
+      }
+
+      // While Loop
+      // Sama seperti for loop, tetapi hanya kondisi saja dan lebih sederhana
+      let a = 1;
+      while (/* Kondisi */ a <= 10) {
+        console.log(a); // Hasil sama seperti For Loop
+        a++; // Increment
+      }
+
+      // While Do Loop
+      // Looping akan terjadi diawal lalu dicek diakhir
+      let count = 0;
+
+      do {
+        console.log("Current count: " + count);
+        count++;
+      } while (count <= 10);
+
+      //   Perulangan Ganjil
+      for (let i = 1; i < 10; i++) {
+        if (i % 2 === 0) {
+          continue; // Skip
+        }
+        console.log(i);
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>If Expression</title>
+</head>
+<body>
+    <script>
+        // Penggunaan If Pada Javascript
+        // Sama Seperti Python
+        const nilai = 50;
+
+        if (nilai > 60) {
+            console.log(`Selamat Kamu Mendapatkan Nilai : ${nilai}. Kamu Lulus`)
+        }
+
+        else {
+            console.log(`Maaf, Kamu Tidak Lulus`)
+        };
+
+
+        // Contoh If Expression 2 
+        const umur = 16;
+
+        if (umur > 25) {
+            console.log("Dewasa");
+        }
+
+        else if (umur > 15) { // Ini adalah else if expression yang berfungsi untuk melakukan percabangan dalam banyak kondisi
+            console.log("Remaja"); // Ini akan dijalankan jika If kondisi diatasnya tidak terpenuhi
+        }
+
+        else {
+            console.log("Anak- Anak");
+        }
+
+
+        // Sistem Penilaian Menggunakan If Else
+        let nilaiUjian = 100;
+
+        if (nilaiUjian < 75) {
+            console.log(`NIlai Kamu Dibawah KKM Yaitu ${nilaiUjian}, Coba Lagi Kembali!`);
+        }
+        else if (nilaiUjian == 75) {
+            console.log(`NIlai Kamu Pas KKM Yaitu ${nilaiUjian}`);
+        }
+        else {
+            console.log(`Selamat Kamu Mendapatkan Nilai Diatas KKM Yaitu Sebesar ${nilaiUjian}`);
+        };
+        
+
+
+        //  Operator Ternary (Operator Ini Hampir Sama Seperti If Condition tetapi berada dalam satu baris)
+        // Struktur (Var = Kondisi ? nilaiJikaTrue : nilaiJikaFalse)
+        let usia = 24;
+        let status = umur < 17 ? "Dewasa" : "Anak - Anak";
+        console.log(status); // Expected Output Is "Dewasa"
+
+
+
+        let tierNinja = "Hokage";
+        let umur1 = 16;
+
+        if (tierNinja == "Hokage" || umur1 >= 20) {
+            console.log(`Kamu Adalah NInja Tier ${tierNinja} Umur ${umur1}`);
+        }
+        else {
+            console.log("Kamu Belum Cukup Umur Nak");
+        }
+    </script>
+</body>
+</html>

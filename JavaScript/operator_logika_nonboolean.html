@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Operator Logika Di Non Boolean</title>
+</head>
+<body>
+    <script>
+
+        // Operator Logika Di Non Boolean
+        // Operator Logika = && ||
+        // Pada Non Boolean, data yang dibaca mulai dari sebelah kiri dan jika true akan diambil pertama
+        // Jika keduanya false, maka yang diambil adalah yang kanan
+
+        console.log(0 || "Nol"); // "Nol"
+        console.log(null || "Null"); // "Null"
+        console.log(null || undefined); // Undefined
+
+
+        // Operator Ini Sering Digunakan Dalam Kasus Berikut
+        let fullName = {
+            firstName : "Mario",
+            middleName : "Leonard",
+            lastName : "Salim"
+        };
+
+        // Operator &&
+        // Jika keduanya true, maka yang diambil adalah yang kanan
+        // Ini akan mencari data falsy terlebih dahulu
+
+        console.log(0 && "Nol") // 0
+        console.log(null && "Null") // null
+        console.log(null && undefined) // null
+        console.log("NULL" && "UNDEFINED") // UNDEFINED
+
+        let name = fullName.firstName || fullName.middleName; // Data pertama yang akan muncul yaitu Mario
+        console.log(name);
+
+        let user = [];
+        let password = [];
+        
+        for(;user !== "Mario Leonard Salim" && password !== "ac251525";) {
+            // Pop-Up Login Yang Mengarah Ke Array
+            user = prompt("Input Your Name", []);
+            password = prompt("Input Your Password", []);
+            // Jawaban Ketika True Dan False
+            if(user == "Mario Leonard Salim" && password == "ac251525") {
+                // Jika Pass Benar
+                alert(`Hello ${user}, Welcome Back`)
+        }   // Jika Pass Salah
+            else {
+                alert("Your Password Is Wrong Try Again");
+        };
+        };
+
+        
+
+        
+        console.table(user);
+        console.table(password);
+        
+    </script>
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Function Parametetr</title>
+  </head>
+  <body>
+    <script>
+      // Parameter dalam pemrograman adalah variabel yang digunakan dalam sebuah fungsi untuk menerima nilai saat fungsi tersebut dipanggil.
+      // Parameter berfungsi sebagai input atau data yang digunakan oleh fungsi untuk melakukan tugasnya. Dengan kata lain, parameter adalah cara untuk membuat fungsi lebih fleksibel dan dapat berinteraksi dengan data yang berbeda-beda.
+      // Kita bisa mengirim informasi ke function yang kita panggil
+      // Parameter ditempatkan didalam ()
+      // Parameter bersifat optional jadi jika tidak diisi maka javascript tidak akan terjadi error
+      // Contoh
+
+      function name(firstName, lastName) {
+        // First dan Last Nmae adalah parameter yang berperan sebagai variable dalam function untuk menerima input setelah dipanggil (Datanya Kosong)
+        console.log(`Hello ${firstName} ${lastName}`);
+      }
+
+      name("Mario", "Leonard"); // Yang berada didalam kurung adalah value dari parameternya dan menginput data ke variable di function
+      name("Mario", "Firefly"); // Setiap panggilan function, parameter dapat berubah sesuai inputnya
+
+      //   Return Value
+      // Return dalam javascript bertugas untuk mengembalikan nilai/hasil yang sudah diolah dalam function kepada pemanggil function
+      function returnValue(x, y) {
+        const value = `This Is Return Value ${x} and ${y}`;
+
+        return value; // Mengakhiri kode di function
+        console.log("Ini tidak akan dijalankan"); // Kode ini tidak akan dijalankna karena return akan menghentikan function
+      }
+
+      const result = returnValue(2, 10);
+      console.log(result);
+      console.log(returnValue(2, 4));
+
+      function tambah(x, y) {
+        return (x += y); // Return Value Menggunakan Assignment Operator
+      }
+
+      const hasil = tambah(2, 12);
+      console.log(hasil);
+
+      // Mencari angka menggunakan function return dan for of
+      const dataAngka = [1, 2, 3, 4, 5, 6, 7, 6, 86, 86, 878];
+      const search = 2;
+
+      function angka(array, searchValue) {
+        for (const element of array) {
+          if (element === searchValue) {
+            return true;
+          }
+        }
+        return false;
+      }
+
+      const hasilAngka = angka(dataAngka, search);
+      console.log(hasilAngka);
+
+      // Default Parameter
+      function fungsi(nama, gender = "UNKNOWN") {
+        const identitas = console.log(`${nama}, ${gender}`);
+      }
+
+      fungsi(prompt([]), prompt([]));
+    </script>
+  </body>
+</html>

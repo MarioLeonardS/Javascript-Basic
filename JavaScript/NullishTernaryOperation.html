@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nullish Coalescing And Ternary Operator</title>
+</head>
+<body>
+    <script>
+
+        // Ternary adalah operator sederhana untuk membuat suatu kondisi seperti If tetapi lebih sederhana
+        let usia = 24;
+        let result = usia >= 18 ? "Dewasa" : "Anak-Anak"; // Menggunakan tanda tanya ? untuk melakukan operator ternary 
+        console.log(result);
+
+
+        // Operator Nullish Coalescing
+        let parameter; // Data Null/Undefined
+
+        let value = parameter ?? "Ini adalah data kedua dari Nullish Coaliscing Operator"; // Jika var parameter adalah null atau undefined maka akan menjalankan perintah dikanan ?? atau true
+        console.log(value);
+
+
+        // Jika Null
+        let isi = 23;
+        let hasil = isi ?? "Null";
+        console.log(hasil) // Hasilnya akan 23 atau false karena pada variable isi memiliki value 23
+
+
+
+        // JIka parameter null, maka data disebelahnya akan dijalankan
+        let parameter1;
+        let hasil1 = parameter1 ?? "Isi dari Variable Parameter1";
+        console.log(parameter1);
+    </script>
+</body>
+</html>

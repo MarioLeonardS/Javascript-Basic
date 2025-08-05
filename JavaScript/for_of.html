@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>For Of</title>
+  </head>
+  <body>
+    <script>
+      // For Of
+      // Ini digunakan untuk melakukan iterasi terhadap value array, string, dll selain Object
+      // Untuk array, ini akan mengeluarkan isi dari index, dsedangkan pada string akan mengeja karakter
+
+      const names = ["Mario", "Leonard", "Salim"];
+      for (const name of names) {
+        document.writeln(`${name}`);
+      }
+
+      const fullName = "Mario Leonard Salim";
+      for (const characters of fullName) {
+        console.log(`${characters}`);
+      }
+    </script>
+  </body>
+</html>

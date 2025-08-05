@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>For IN</title>
+  </head>
+  <body>
+    <script>
+      // For in Loop
+      // For In digunakan untuk melakukan pengecekan dan mengiterasi data pada array dan object, tetapi untuk array tidak disarankan untuk menggunakan for in.
+      // Untuk tipe data array bisa menggunakan For Of
+      //   Fungsi For In : Melakukan perulangan/iterasi terhadap seluruh data properti dari object dan index dari array
+      // Syntax : for(variable in object) {statement}
+
+      // Object
+      const object1 = {
+        buah: "Anggur",
+        minuman: "Kopi",
+        makanan: "Gado-Gado",
+        umur: 10,
+      };
+
+      //   Iterasi Object
+      for (const isi in object1) {
+        console.log(`${isi} = ${object1[isi]}`);
+        console.log(object1);
+        console.log([isi] in object1);
+      }
+    </script>
+  </body>
+</html>

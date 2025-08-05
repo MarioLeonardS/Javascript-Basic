@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>With Statement</title>
+  </head>
+  <body>
+    <script>
+      // With Statement adalah sebuah fitur yang digunakan untuk menurunkan scope data
+      //   Dengan with statement kita bisa mengakses properti tanpa memanggil objectnya
+
+      const names = {
+        murid1: "Mario Leonard",
+        murid2: "Leonard Salim",
+        murid3: "Mario Salim",
+      };
+
+      with (names) {
+        console.log(murid1);
+        console.log(murid2);
+        console.log(murid3);
+      }
+
+      //   Tetapi with statement tidak direkomendasikan untuk digunakan karena dapat membuat kode menjadi ambigu/bermakna ganda
+    </script>
+  </body>
+</html>

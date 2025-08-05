@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Penggunaan Switch, Case, Dan Break Pada Javascript</title>
+</head>
+<body>
+    
+
+<script>
+
+    // Penggunaan Switch
+    // Switch adalah struktur kontrol yang digunakan untuk membandingkan sebuah nilai dengan banyak kemungkinan (case) dan mengeksekusi blok kode berdasarkan hasil yang cocok (Hampir sama dengan IF Expression).
+
+    // Sistem Pembagian Kelas Menurut Crit Value Dari Satu Karakter
+    // Crit Valuenya
+    const critValue = 50;
+
+    // Variable Class
+    let statusClass;
+    if (critValue >= 400) {
+        statusClass = "World Level";
+    }
+
+    else if (critValue >= 300) {
+        statusClass = "SSS";
+    }
+
+    else if (critValue >= 200) {
+        statusClass = "SS";
+    }
+
+    else if (critValue >= 100) {
+        statusClass = "S";
+    }
+
+    else {
+        statusClass = "A";
+    }
+    
+    // Switch (Outputnya)
+    switch (statusClass) {
+        case "World Level" : // Case = Kasus
+            console.log(`Your Relic Is ${statusClass}. Your Crit Value is ${critValue}% OMG!`) // Jika Kasus Terpenuhi, Perintah Ini Akan Dijalankan
+            break; // Break Berfungsi Untuk Mengakhiri Dan Memisahkan Perintah Diatasnya Jika Terpenuhi
+            case "SSS" :
+                case "SS" :
+                console.log(`Your Relic Is ${statusClass}. Your Crit Value is ${critValue}% GoodJob!`);
+                break;
+                case "S" :
+                    console.log(`Your Relic Is ${statusClass}. Your Crit Value is ${critValue}% Nice Try!`)
+                    break;
+                    default : // Default = Else
+                    console.log(`Your Relic Is ${statusClass}. Your Crit Value is ${critValue}% Try Again!`)
+    }
+
+
+    // Typeof digunakan untuk melakukan pengecekan tipe data terhadap variable yang dicek
+    let tipeData;
+    console.log(typeof tipeData);
+
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistem Login Menggunakan Pop-Up dan Loop</title>
+</head>
+<body>
+    <script>
+
+        // Variable User dan Password (Input akan tersimpan kedalam String)
+        let user = "";
+        let password = "";
+        
+        // Gunakan while dengan kondisi OR agar loop terus berjalan jika user atau password salah
+        while(user !== "Mario Leonard Salim" || password !== "kumar") {
+            // Pop-Up Login Yang Mengarah Ke String
+            user = prompt("Input Your Name", "");
+            password = prompt("Input Your Password", "");
+            // Jawaban Ketika True Dan False
+            if(user === "Mario Leonard Salim" && password === "kumar") {
+                // Jika Pass Benar
+                alert(`Hello ${user}, Welcome Back`)
+            } else {
+                // Jika Pass Salah
+                alert("Password Incorrect");
+            };
+        };
+
+        console.log(user);
+        console.log(password);
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tipe Data Object</title>
+</head>
+<body>
+    <script>
+
+        // Tipe data object
+        // Membuat Tipe Data Object Kosong
+        const orang = {};
+
+        // Menambah Data
+        orang["Nama"] = "Mario Leonard Salim";
+        orang["Kelas"] = "XI TJKT 2";
+        orang["Umur"] = 16;
+
+        console.table(orang);
+
+        // Menghapus Object
+        delete orang["Umur"];
+        console.log(orang);
+
+        // Membuat Object dengan Properties (Sama seperti membuat banyak properti dalam satu code)
+        const bio = {
+            nama: "Mario", // Metode ini sama saja seperti menambah data, tetapi dibuat menjadi lebih simple karena hanya menggunakan 1 var saja tanpa menuliskan code baru
+            umur: 16, // Ini bukan variable, tetapi properti yang bertipe data String
+            alamat: "Indonesia"
+        };
+
+        bio["nama"] = "Kumar";
+        console.table(bio);
+
+        delete bio["alamat"];
+        console.table(bio);
+
+        // Mengakses Property Object
+        console.log(`Nama : ${bio.nama}`);
+        console.log(`Umur : ${bio.umur}`);
+    </script>
+</body>
+</html>

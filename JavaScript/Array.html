@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array</title>
+</head>
+<body>
+    <script>
+
+        // Tipe data Array []
+        // Tipe data ini memungkinkan kita untuk menyimpan banyak data dalam satu variable
+        // Contoh :
+        let nama = ["Mario", "Firefly", "Castorice", "Robin"];
+        document.writeln(`Hello ${nama[0]} and ${nama[1]}. Welcome Back`); // Gabungan String Template dan Array
+        console.table(nama);
+
+        let kelas = [1,2,3,4,5,6,7,8,9,10,11,12];
+        document.writeln(kelas);
+
+        // Menggabungkan Array 1 dan 2
+        let siswa = [`Nama : ${nama[0]}, Kelas :  ${kelas[10]}`,`Nama : ${nama[1]}, Kelas :  ${kelas[10]}` ];
+        document.writeln(siswa);
+
+
+        // Menambahkan data kedalam Array kosong
+        // Untuk menambahkan data ke Array, bisa menggunakan .push (variable.push(...))
+        let jurusan = [];
+        jurusan.push("TJKT", "AKUNTANSI", "OTKP", "MULTIMEDIA", "BDP", "RPL"); // Menambahkan data ke Array
+        jurusan.push("ELEKTRO", "MESIN", "BILINGUAL"); // Menambahkan data lagi ke Array
+        // Memanggil data pada Array
+        console.table(jurusan);
+        // Menggambil beberapa data pada Array
+        console.log(`Ini adalah jurusan yang mempelajari ilmu komputer dan coding = ${jurusan[5]}`);
+        console.log(`Ini adalah jurusan yang saya ambil yaitu : ${jurusan[0]}`);
+        console.log(`Ini adalah jurusan paling populer dan banyak minat : ${jurusan[1]}`)
+
+
+        // END
+        let nomor = [1,2,3,4,5,6,7,8,8,10,11,12,13,14,15,16,17];
+        nomor.push(18, 19, 20);
+        console.table(nomor);
+
+        let names = [];
+        names.push("Phainon", "Cipher", "Aglaea", "Castorice", "Mydei", "Anaxa", "Hyacine", "Trailblaze", "Dan Heng", "Tribbie", "The Herta", "Sunday", "Firefly", "Himeko", "Welt", "Acheron", "Robin", "Boothill");
+        console.table(names);
+
+
+        // Melihat panjang index pada Array
+        console.table(names.length); // Index = 18
+
+        // Mengubah data pada sebuah index
+        let brand = [];
+        brand.push("Lenovo", "Asus", "HP", "DELL", "Acer", "TOSHIBA", "AXIOO", "MSI"); // Index 1 = Asus
+        brand[1] = "Asus ROG"; // Mengubah data index ke 1 pada Array | Index 1 After Changed = Asus ROG
+        console.table(brand);
+
+        // Menghapus data pada Array (Data yang dihapus tidak akan menggeser posisi index lain)
+        let mobil = [];
+        mobil.push("Toyota", "Honda", "Kawasaki", "Bugati");
+        delete mobil[0]; // Menghapus Toyota didalam Array
+        mobil.push("BMW");
+        console.table(mobil);
+
+        // Data index yang telah dihapus dapat diisi kembali 
+        mobil[0] = "Supra X";
+        console.table(mobil);
+        
+    </script>
+</body>
+</html>

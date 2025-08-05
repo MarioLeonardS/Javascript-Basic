@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rest Parameter</title>
+  </head>
+  <body>
+    <script>
+      // Rest Parameter adalah sebuah parameter yang bisa menrima data lebih dari satu atau sebanyak-banyaknya dan data yang dikirmkan akan dikonversi menjadi array
+      // Rest Parameter hanya dapat dipakai di akhir dan tunggal (Hanya ada 1 dan posisinya harus paling belakang)
+      // Untuk membuat rest parameter bisa tambahkan tanda titik tiga kali didepan parameter
+      // Contoh :
+      function sum(nama, ...jumlah) {
+        // Function
+
+        let total = 0;
+        for (const nilai of jumlah) {
+          // Iterasi Penjumlahan Menggunakan For Of
+          total += nilai; // Menambahkan Total Dengan Nilai yang berisikan angka
+        }
+        console.log(`Jumlah ${nama} adalah ${total}`);
+        return total;
+      }
+
+      const hasil = sum("Jeruk", 200, 90, 60, 53); // Value Pertama
+
+      //   Spread Syntax adalah metode untuk mengkonversi data Array menjadi Rest Parameter
+      // Ini berguna jika ingin memasukan data berupa array ke dalam rest parameter
+
+      // Contoh tanpa Spread Syntax
+      const values = [2, 5, 6, 7, 8, 10, 12]; // Array
+      const nonSpread = sum("Total", values); // Ini hanya akan mengeluarkan hasil value dari array dan tidak dijumlahkan
+
+      //   Contoh dengan Spread Syntax
+      const spreadValue = sum("Total", ...values); // Value Ke-3
+    </script>
+  </body>
+</html>

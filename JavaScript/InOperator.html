@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>In Operator</title>
+</head>
+<body>
+    <script>
+
+        // In Operator adalah sebuah operrator yang digunakan untuk mengecek apakah sebuah index atau properti ada didalam object atau array dan hasilnya ditandai dengan tipe data boolean
+        // PERINGATAN : Jika nilai dari array dan propertinya undefined atau null maka akan tetap dianggap ada
+
+        // Contoh Object
+        let nama = {
+            firstName : "Mario",
+            middleName : "Leonard",
+            lastName : "Salim"
+        };
+        
+        const resultVar = "firstName" in nama; // Expected Output Is True
+        console.table(nama);
+        console.log(resultVar); // True, Karena properti firstname ada didalam Object
+
+
+        // Contoh Array
+        let siswaPKL = [];
+        siswaPKL.push("Mario Leonard Salim", "Kelvin Surya Jaya", "Raditya Tantowi");
+        const result = [2] in siswaPKL; // Expected Output Is True (Apakah Index 2 ada di dalam variable siswaPKL)
+        console.table(siswaPKL);
+        console.log(result); // Output adalah true karena array 2 ada didalam siswaPKL
+
+    </script>
+</body>
+</html>

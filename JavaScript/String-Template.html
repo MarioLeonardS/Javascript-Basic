@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>String Template</title>
+</head>
+<body>
+    <script>
+        // String Template : Variable
+        const umur = 16;
+        const umurSekarang = `Umur : ${umur}`;
+        console.log(umurSekarang)
+
+        const namaDepan = "Mario";
+        const namaTengah = "Leonard";
+        const namaBelakang = "Salim";
+        const fullName = "Mario Leonard Salim";
+
+        const namaLengkap = `${namaDepan} ${namaTengah} ${namaBelakang}`;
+        console.log(namaLengkap);
+        console.log(fullName);
+
+        // String Template : Kombinasi Matematika dan Logika
+        const nama = "Mario Leonard Salim";
+        const nilaiCoding = 90;
+        const nilaiMatematika = 55;
+        const lulus = nilaiCoding >80 || nilaiMatematika >70;
+
+        const profile = `Nama : ${nama}, Lulus/Tidak : ${lulus}`;
+        console.log(profile);
+
+        // String Template : Multiline
+        // String Multiline hanya berlaku di backtick
+        const Multiline = `
+        Halo semuanya nama saya Mario Leonard Salim
+        Kelas XI TKJ 2
+        Asal Sekolah SMK LETRIS INDONESIA 2
+        Hobi : Ngoding dan Game
+        `;
+
+        document.writeln("<pre>");
+            document.writeln(Multiline); // Hasil dari Multiline
+        document.writeln("</pre>")
+
+
+    </script>
+</body>
+</html>

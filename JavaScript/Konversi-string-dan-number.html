@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Konversi String Dan Number</title>
+</head>
+<body>
+    <script>
+
+        // Masalah tanpa konversi
+        const value1 = 1;
+        const value2 = "2";
+        const sum = value1 + value2;
+        console.log(`Hasil : ${sum}`); // Hasil akan menjadi 12 yang bertipe string
+
+        // Konversi String Menjadi Bilangan Bulat
+        const nilai1 = parseInt("23");
+        const nilai2 = 27;
+        const jumlah = nilai1 + nilai2;
+        console.log(`Hasil Nilai : ${jumlah}`); // Hasil akan menjadi number 50 karena pada nilai1 sudah dikonversi menjadi tipe data number
+
+        // Konversi Lainnya
+        document.writeln(`Ini adalah hasil dari konversi parseInt : ${parseInt(3.2)}, pada parseInt tidak bisa menampilkan koma karena tidak bisa menampilkan bilangan pecahan atau desimal`);
+        document.writeln("<br>");
+        document.writeln(`Ini adalah hasil dari konversi parseFloat : ${parseFloat(3.2)}`);
+        document.writeln("<br>");
+        document.writeln(`Ini adalah hasil dari konversi Number : ${Number(3.2)}`);
+        
+        // Konversi Number to String
+        const a = 2;
+        const b = 6;
+        const c = a.toString() + b.toString();
+        console.log(`Hasil A + B : ${c}`);
+
+        // NaN (Not a Number)
+        document.writeln(`Ini adalah hasil dari konversi parseInt : ${parseInt("String")}`); // NaN
+        document.writeln(`Ini adalah hasil dari konversi parseFloat : ${parseFloat("3.2mario")}`); // 3.2 (String tidak muncul karena itu sebuah kesalahan dan number akan muncul terlebih dahulu)
+        document.writeln(`Ini adalah hasil dari konversi parseInt : ${Number("1salah")}`);
+        document.writeln(`Ini adalah hasil dari konversi parseInt : ${Number("3.2salah")}`);
+        document.writeln(`Ini adalah hasil dari konversi parseInt : ${Number("salah")}`);
+        console.log(isNaN(20))
+
+        // Fungsi Number tidak akan mentolerir
+    </script>
+</body>
+</html>
